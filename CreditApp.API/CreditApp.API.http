@@ -1,0 +1,30 @@
+@CreditApp.API_HostAddress = http://localhost:5098
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0QGNyZWRpdGFwcC5jb20iLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImI3ZjNhMmQ0LTljMWUtNGY2YS04ZTJiLTNjOWQ3YTVmMWU0MiIsImV4cCI6MTc2ODQyNjg1M30.8lLdIpxuani6xIwprgL49ra69VSO6-fbOHjvKhcz9c4
+
+
+### Login
+# @name login
+POST {{CreditApp.API_HostAddress}}/api/Auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "test@creditapp.com",
+  "password": "Password123!"
+}
+
+
+### Add Card
+POST {{CreditApp.API_HostAddress}}/api/Card/add
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+X-Custom: {{login.response.body.$.token}}
+
+{
+  "cardNumber": "12312312",
+  "holderName": "dsdsds"
+}
+
+
+###

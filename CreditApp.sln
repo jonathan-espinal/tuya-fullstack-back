@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditApp.Auth", "CreditApp.Auth\CreditApp.Auth.csproj", "{BE24EE0D-3C0F-4CBA-8A37-190CCD88D50B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditApp.API", "CreditApp.API\CreditApp.API.csproj", "{E814E499-8C4D-4D51-BC85-0F30B88DC93E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditApp.Cards", "CreditApp.Cards\CreditApp.Cards.csproj", "{E2A66F6F-632A-4E33-B804-E13F96350F44}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docker", "Docker", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditApp.Common", "CreditApp.Common\CreditApp.Common.csproj", "{0D1697F8-E6C7-4BF8-BB62-E64B79968C15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE24EE0D-3C0F-4CBA-8A37-190CCD88D50B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE24EE0D-3C0F-4CBA-8A37-190CCD88D50B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE24EE0D-3C0F-4CBA-8A37-190CCD88D50B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE24EE0D-3C0F-4CBA-8A37-190CCD88D50B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E814E499-8C4D-4D51-BC85-0F30B88DC93E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E814E499-8C4D-4D51-BC85-0F30B88DC93E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E814E499-8C4D-4D51-BC85-0F30B88DC93E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E814E499-8C4D-4D51-BC85-0F30B88DC93E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2A66F6F-632A-4E33-B804-E13F96350F44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2A66F6F-632A-4E33-B804-E13F96350F44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2A66F6F-632A-4E33-B804-E13F96350F44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2A66F6F-632A-4E33-B804-E13F96350F44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D1697F8-E6C7-4BF8-BB62-E64B79968C15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D1697F8-E6C7-4BF8-BB62-E64B79968C15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D1697F8-E6C7-4BF8-BB62-E64B79968C15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D1697F8-E6C7-4BF8-BB62-E64B79968C15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFDC2AD3-E4FD-4EB7-BA2C-669968D92B13}
+	EndGlobalSection
+EndGlobal

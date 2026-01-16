@@ -1,0 +1,6 @@
+@CreditApp.Auth_HostAddress = http://localhost:5067
+
+GET {{CreditApp.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
